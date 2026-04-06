@@ -1,0 +1,46 @@
+    body {
+            font-family: "Times New Roman", Times, serif; 
+            margin: 20px;
+        }
+
+        .seccion-principal {
+            text-align: center; 
+            margin-top: 50px;
+        }
+
+        .contenedor-imagenes {
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            gap: 15px; 
+            margin: 20px 0;
+            flex-wrap: wrap; 
+        }
+
+        .caja {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch; 
+        }
+
+        .caja img {
+            width: 220px;
+            height: 220px;
+            object-fit: contain; 
+            background-color: #e9e9e9; 
+            padding: 10px;
+            margin-bottom: 5px;
+        }
+
+        .caja input {
+            padding: 5px;
+            border: 1px solid #999;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        #resultado {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }

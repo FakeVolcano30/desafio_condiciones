@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío 2 - Condiciones</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+    <section class="seccion-principal">
+        <h2>Ingresa los números en las cajas</h2>
+        
+        <div class="contenedor-imagenes">
+            <div class="caja">
+                <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"" alt="Sticker 1">
+                <input type="number" id="valor1" min="0" max="9" value="0">
+            </div>
+            
+            <div class="caja">
+                <img src="https://cdn.iconscout.com/icon/free/png-256/free-slack-logo-icon-download-in-svg-png-gif-file-formats--brand-social-media-pack-logos-icons-226074.png" alt="Sticker 2">
+                <input type="number" id="valor2" min="0" max="9" value="0">
+            </div>
+            
+            <div class="caja">
+                <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Sticker 3">
+                <input type="number" id="valor3" min="0" max="9" value="0">
+            </div>
+        </div>
+
+        <button onclick="verificarPassword()">Verificar</button>
+        <p id="resultado"></p>
+    </section>
+
+   
+        <script src="./condicion.js"></script>
+    
+</body>
+</html>
