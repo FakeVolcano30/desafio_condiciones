@@ -9,22 +9,39 @@
 <body>
 
     <section class="seccion-principal">
+        <div id="imagen"></div>
+
+        <h2>Puedes llevar hasta 10 stickers en total</h2>
+        <div class="contenedor-imagenes">
+        <div class="caja">
+ <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"" alt="Sticker 1">
+ <input type="number" id="valor1" min="0" max="10" value="0">
+</div>
+ <div class="caja">
+ <img src="https://cdn.iconscout.com/icon/free/png-256/free-slack-logo-icon-download-in-svg-png-gif-file-formats--brand-social-media-pack-logos-icons-226074.png" alt="Sticker 2">
+ <input type="number" id="valor2" min="0" max="10" value="0">
+</div>
+ <div class="caja">
+ <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Sticker 3">
+ <input type="number" id="valor3" min="0" max="10" value="0">
+ </div>
+</div>
+<button onclick="verificarCantidad()">Verificar</button>
+ <p id="result"></p>
+
+
+
         <h2>Ingresa los números en las cajas</h2>
-        
         <div class="contenedor-imagenes">
             <div class="caja">
-                <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"" alt="Sticker 1">
-                <input type="number" id="valor1" min="0" max="9" value="0">
+                <input type="number" id="cr1" min="0" max="9" value="0">
             </div>
             
             <div class="caja">
-                <img src="https://cdn.iconscout.com/icon/free/png-256/free-slack-logo-icon-download-in-svg-png-gif-file-formats--brand-social-media-pack-logos-icons-226074.png" alt="Sticker 2">
-                <input type="number" id="valor2" min="0" max="9" value="0">
+                <input type="number" id="cr2" min="0" max="9" value="0">
             </div>
-            
             <div class="caja">
-                <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Sticker 3">
-                <input type="number" id="valor3" min="0" max="9" value="0">
+                <input type="number" id="cr3" min="0" max="9" value="0">
             </div>
         </div>
 
